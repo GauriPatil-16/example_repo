@@ -5,4 +5,4 @@ condition = False
 if condition:
     print("this is 3")
 else:
-    print("this is 1")
+    prnt("this is 1")
