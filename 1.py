@@ -1,6 +1,5 @@
 print("qwertyujki")
 print("hello gauri")
-
 condition = False
 if condition:
     print("this is 3")
